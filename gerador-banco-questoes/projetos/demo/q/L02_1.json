@@ -1,0 +1,194 @@
+[
+ {
+  "id": "L02-001",
+  "sub": "2.1.1",
+  "dif": "fácil",
+  "formato": "calculo",
+  "enun": "A média aritmética da série 4, 6, 8, 10 e 12 é igual a:",
+  "alts": [
+   "6",
+   "8",
+   "10",
+   "40"
+  ],
+  "ok": 1,
+  "com": "Média = (4 + 6 + 8 + 10 + 12) ÷ 5 = 40 ÷ 5 = 8. Como os valores são simétricos em torno do centro, a média coincide com a mediana; 40 é só a soma.",
+  "tab": null
+ },
+ {
+  "id": "L02-002",
+  "sub": "2.1.1",
+  "dif": "média",
+  "formato": "calculo",
+  "enun": "Na série 2, 9, 4, 15, 6 e 30, a mediana é igual a:",
+  "alts": [
+   "11",
+   "6",
+   "7,5",
+   "9"
+  ],
+  "ok": 2,
+  "com": "Ordenando: 2, 4, 6, 9, 15, 30. Com número par de valores, a mediana é a média dos dois centrais: (6 + 9) ÷ 2 = 7,5. A média (11) é puxada para cima pelo valor extremo 30.",
+  "tab": null
+ },
+ {
+  "id": "L02-003",
+  "sub": "2.1.1",
+  "dif": "média",
+  "formato": "direta",
+  "enun": "Em uma distribuição de renda com forte assimetria à direita, com poucos valores muito altos, espera-se que:",
+  "alts": [
+   "a mediana fique acima da média, puxada pelos valores mais altos.",
+   "a média, a mediana e a moda sejam exatamente iguais.",
+   "a moda coincida sempre com o maior valor observado na série.",
+   "a média fique acima da mediana."
+  ],
+  "ok": 3,
+  "com": "Valores extremos altos puxam a média, mas pouco afetam a mediana. Na assimetria à direita, em geral moda < mediana < média; por isso a mediana costuma descrever melhor a renda típica.",
+  "tab": null
+ },
+ {
+  "id": "L02-004",
+  "sub": "2.1.1",
+  "dif": "média",
+  "formato": "itens",
+  "enun": "Sobre as medidas de posição, considere:\nI – A moda é o valor mais frequente e pode não ser única.\nII – A mediana é menos sensível a valores extremos que a média.\nIII – A média aritmética sempre coincide com um dos valores observados.\nEstá correto o que se afirma em:",
+  "alts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "ok": 0,
+  "com": "Uma distribuição pode ser bimodal ou multimodal (I), e a mediana depende só da posição central, resistindo a extremos (II). A média de 1, 2 e 4 é 2,33, que não é valor observado (III errada).",
+  "tab": null
+ },
+ {
+  "id": "L02-005",
+  "sub": "2.2.1",
+  "dif": "média",
+  "formato": "calculo",
+  "enun": "A variância populacional da série 2, 4 e 6 é de aproximadamente:",
+  "alts": [
+   "4,00",
+   "2,67",
+   "1,63",
+   "8,00"
+  ],
+  "ok": 1,
+  "com": "Média = 4; desvios ao quadrado: 4, 0 e 4, soma 8. Variância populacional = 8 ÷ 3 ≈ 2,67. Dividindo por n − 1 = 2 (amostral) seria 4; 1,63 é o desvio-padrão populacional.",
+  "tab": null
+ },
+ {
+  "id": "L02-006",
+  "sub": "2.2.1",
+  "dif": "difícil",
+  "formato": "calculo",
+  "enun": "O desvio-padrão amostral da série 3, 5, 7 e 9 é de aproximadamente:",
+  "alts": [
+   "2,24",
+   "6,67",
+   "2,58",
+   "5,00"
+  ],
+  "ok": 2,
+  "com": "Média = 6; soma dos desvios ao quadrado = 9 + 1 + 1 + 9 = 20. Variância amostral = 20 ÷ 3 ≈ 6,67; desvio-padrão = √6,67 ≈ 2,58. Dividindo por 4 (populacional) seria √5 ≈ 2,24.",
+  "tab": null
+ },
+ {
+  "id": "L02-007",
+  "sub": "2.2.1",
+  "dif": "média",
+  "formato": "duas",
+  "enun": "Sobre as propriedades da variância:\nO professor A afirma que somar uma mesma constante a todos os valores não altera a variância.\nO professor B argumenta que multiplicar todos os valores por 2 também dobra a variância.\nPode-se afirmar que:",
+  "alts": [
+   "Somente A está correto.",
+   "Somente B está correto.",
+   "Ambos estão corretos.",
+   "Ambos estão incorretos."
+  ],
+  "ok": 0,
+  "com": "Somar uma constante desloca todos os valores sem mudar a dispersão (A). Multiplicar por k multiplica a variância por k²: por 2, ela quadruplica, e é o desvio-padrão que dobra (B errado).",
+  "tab": null
+ },
+ {
+  "id": "L02-008",
+  "sub": "2.2.1",
+  "dif": "fácil",
+  "formato": "direta",
+  "enun": "O desvio-padrão é mais usado que a variância na interpretação dos dados porque:",
+  "alts": [
+   "é sempre menor que a média aritmética da série analisada.",
+   "não é afetado pelos valores extremos da série observada.",
+   "dispensa o cálculo prévio da média aritmética da série.",
+   "é expresso na mesma unidade dos dados."
+  ],
+  "ok": 3,
+  "com": "A variância fica na unidade ao quadrado (reais ao quadrado, por exemplo). O desvio-padrão, sua raiz, volta à unidade original e é mais fácil de comparar com a média.",
+  "tab": null
+ },
+ {
+  "id": "L02-009",
+  "sub": "2.2.2",
+  "dif": "fácil",
+  "formato": "calculo",
+  "enun": "Uma série tem média 50 e desvio-padrão 10. O coeficiente de variação é de:",
+  "alts": [
+   "10%",
+   "20%",
+   "50%",
+   "5%"
+  ],
+  "ok": 1,
+  "com": "CV = desvio-padrão ÷ média = 10 ÷ 50 = 0,20 = 20%. O CV mede a dispersão relativa e permite comparar séries com médias ou unidades diferentes.",
+  "tab": null
+ },
+ {
+  "id": "L02-010",
+  "sub": "2.2.2",
+  "dif": "média",
+  "formato": "caso",
+  "enun": "Dois fundos tiveram, no ano, retorno médio mensal e desvio-padrão de: fundo X, 1,0% e 2,0%; fundo Y, 2,0% e 3,0%. Pelo coeficiente de variação, o fundo com menor risco por unidade de retorno é:",
+  "alts": [
+   "o fundo X, por ter o menor desvio-padrão em termos absolutos.",
+   "nenhum dos dois, porque ambos têm o mesmo coeficiente de variação.",
+   "o fundo Y, com CV de 1,5 contra 2,0 do fundo X.",
+   "o fundo X, com CV de 0,5 contra 0,67 do fundo Y."
+  ],
+  "ok": 2,
+  "com": "CV de X = 2,0 ÷ 1,0 = 2,0; CV de Y = 3,0 ÷ 2,0 = 1,5. Y tem mais dispersão absoluta, mas menos risco por unidade de retorno. 0,5 e 0,67 invertem a razão.",
+  "tab": null
+ },
+ {
+  "id": "L02-011",
+  "sub": "2.2.2",
+  "dif": "difícil",
+  "formato": "itens",
+  "enun": "Sobre o coeficiente de variação, considere:\nI – É adimensional, o que permite comparar séries medidas em unidades diferentes.\nII – Não é adequado quando a média está próxima de zero.\nIII – Se todos os valores forem multiplicados por 3, o CV também triplica.\nEstá correto o que se afirma em:",
+  "alts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "ok": 0,
+  "com": "O CV é a razão entre duas grandezas na mesma unidade (I) e explode quando a média se aproxima de zero (II). Multiplicar os dados por 3 triplica média e desvio-padrão, e o CV não muda (III errada).",
+  "tab": null
+ },
+ {
+  "id": "L02-012",
+  "sub": "2.2.2",
+  "dif": "média",
+  "formato": "incorreta",
+  "enun": "Sobre as medidas de dispersão, é INCORRETO afirmar que:",
+  "alts": [
+   "o desvio-padrão é a raiz quadrada da variância da série.",
+   "o coeficiente de variação expressa a dispersão em relação à média.",
+   "a variância amostral divide a soma dos desvios ao quadrado por n − 1.",
+   "a amplitude total considera todos os valores da série no seu cálculo."
+  ],
+  "ok": 3,
+  "com": "A amplitude usa apenas o maior e o menor valor, o que a torna sensível a extremos e pouco informativa. As demais afirmativas estão corretas.",
+  "tab": null
+ }
+]

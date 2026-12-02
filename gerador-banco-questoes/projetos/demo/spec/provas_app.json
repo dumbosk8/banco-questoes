@@ -1,0 +1,104 @@
+[
+ {
+  "id": "P1-01",
+  "of": 1,
+  "n": 1,
+  "ref": "prova_2025",
+  "sub": "1.1.1",
+  "dif": "média",
+  "enun": "Um capital de R$ 5.000,00 aplicado a juros simples de 1,5% ao mês, durante 8 meses, rende juros de:",
+  "alts": [
+   "R$ 600,00",
+   "R$ 630,98",
+   "R$ 5.600,00",
+   "R$ 750,00"
+  ],
+  "ok": 0,
+  "com": "Gabarito oficial: A. Tópico: 1.1.1 (estimado automaticamente)."
+ },
+ {
+  "id": "P1-02",
+  "of": 1,
+  "n": 2,
+  "ref": "prova_2025",
+  "sub": "1.2.2",
+  "dif": "média",
+  "enun": "A taxa efetiva anual equivalente a 1,5% ao mês, em juros compostos, é de aproximadamente:",
+  "alts": [
+   "18,00%",
+   "19,56%",
+   "16,50%",
+   "21,00%"
+  ],
+  "ok": 1,
+  "com": "Gabarito oficial: B. Tópico: 1.2.2 (estimado automaticamente)."
+ },
+ {
+  "id": "P1-03",
+  "of": 1,
+  "n": 3,
+  "ref": "prova_2025",
+  "sub": "1.2.1",
+  "dif": "média",
+  "enun": "Assinale a alternativa INCORRETA sobre taxas de juros compostos.",
+  "alts": [
+   "Taxas equivalentes produzem o mesmo montante no mesmo prazo.",
+   "A taxa nominal precisa ser convertida antes de se calcular o montante.",
+   "A taxa proporcional é sempre equivalente à taxa efetiva.",
+   "A taxa efetiva considera a capitalização dentro do período."
+  ],
+  "ok": 2,
+  "com": "Gabarito oficial: C. Tópico: 1.2.1."
+ },
+ {
+  "id": "P1-04",
+  "of": 1,
+  "n": 4,
+  "ref": "prova_2025",
+  "sub": "2.1.1",
+  "dif": "média",
+  "enun": "Considere a série 10, 12, 12, 15, 21. A mediana e a moda são, respectivamente:",
+  "alts": [
+   "12 e 12",
+   "14 e 12",
+   "12 e 15",
+   "15 e 10"
+  ],
+  "ok": 0,
+  "com": "Gabarito oficial: A. Tópico: 2.1.1 (estimado automaticamente)."
+ },
+ {
+  "id": "P1-05",
+  "of": 1,
+  "n": 5,
+  "ref": "prova_2025",
+  "sub": "2.2.1",
+  "dif": "média",
+  "enun": "Sobre as medidas de dispersão, considere:\nI – A variância é expressa na unidade dos dados ao quadrado.\nII – O desvio-padrão nunca é negativo.\nIII – A amplitude usa todos os valores da série.\nEstá correto o que se afirma em:",
+  "alts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "ok": 0,
+  "com": "Gabarito oficial: A. Tópico: 2.2.1 (estimado automaticamente)."
+ },
+ {
+  "id": "P1-06",
+  "of": 1,
+  "n": 6,
+  "ref": "prova_2025",
+  "sub": "2.2.2",
+  "dif": "média",
+  "enun": "Uma série tem média 40 e desvio-padrão 6. O coeficiente de variação é de:",
+  "alts": [
+   "6,7%",
+   "15%",
+   "24%",
+   "46%"
+  ],
+  "ok": 1,
+  "com": "Gabarito oficial: B. Tópico: 2.2.2."
+ }
+]

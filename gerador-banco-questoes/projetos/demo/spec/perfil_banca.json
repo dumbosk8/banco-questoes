@@ -1,0 +1,49 @@
+{
+ "provas": [
+  {
+   "arquivo": "prova_2025.txt",
+   "questoes": 6,
+   "com_gabarito": 6
+  }
+ ],
+ "questoes": 6,
+ "alternativas_por_questao": {
+  "4": 6
+ },
+ "alternativas_moda": 4,
+ "gabarito_posicoes_pct": {
+  "A": 50.0,
+  "B": 33.3,
+  "C": 16.7,
+  "D": 0.0
+ },
+ "formatos_pct": {
+  "calculo": 66.7,
+  "incorreta": 16.7,
+  "itens": 16.7
+ },
+ "correta_mais_longa_pct": 0.0,
+ "enunciado_caracteres": {
+  "media": 104,
+  "mediana": 84,
+  "max": 223
+ },
+ "alternativa_caracteres": {
+  "media": 17,
+  "mediana": 8
+ },
+ "fechos_frequentes": [],
+ "incidencia_temas_pct": {
+  "1": 50.0,
+  "2": 50.0
+ },
+ "incidencia_folhas": {
+  "1.1.1": 1.0,
+  "1.2.2": 1.0,
+  "1.2.1": 1.0,
+  "2.1.1": 1.0,
+  "2.2.1": 1.0,
+  "2.2.2": 1.0
+ },
+ "sem_tema_identificado": 0
+}

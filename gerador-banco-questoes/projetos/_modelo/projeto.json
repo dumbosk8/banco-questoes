@@ -1,0 +1,23 @@
+{
+ "sigla": "SIGLA",
+ "nome": "Nome completo da prova ou do cargo",
+ "organizador": "Órgão ou entidade",
+ "banca": "Banca examinadora",
+ "prova": {"questoes": 60, "corte": 42, "alternativas": 5, "minutos": [240]},
+ "edital": {"arquivo": "fontes/programa.txt", "nivel_folha": 2},
+ "temas": {
+  "1": {"peso": [45, 55]},
+  "2": {"peso": [45, 55]}
+ },
+ "banco": {
+  "total": 600,
+  "min_por_folha": 3,
+  "dificuldade": {"fácil": 15, "média": 65, "difícil": 20},
+  "formatos": {"direta": 40, "incorreta": 15, "caso": 15, "calculo": 10, "itens": 20},
+  "max_correta_mais_longa": 35,
+  "comentario": [80, 420],
+  "parte_max": 50
+ },
+ "provas_anteriores": {"pasta": "fontes/provas", "no_app": true, "nomes": []},
+ "app": {"formulas": []}
+}

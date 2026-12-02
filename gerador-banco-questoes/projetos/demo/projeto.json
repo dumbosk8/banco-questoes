@@ -1,0 +1,25 @@
+{
+ "sigla": "DEMO",
+ "nome": "Exame de demonstração: Matemática Financeira e Estatística",
+ "organizador": "Banca Exemplo",
+ "banca": "Banca Exemplo",
+ "prova": {"questoes": 10, "corte": 7, "alternativas": 4, "minutos": [30, 45]},
+ "edital": {"arquivo": "fontes/programa.txt", "nivel_folha": 3},
+ "temas": {
+  "1": {"nome": "Matemática financeira", "peso": [40, 60]},
+  "2": {"nome": "Estatística descritiva", "peso": [40, 60]}
+ },
+ "banco": {
+  "total": 24,
+  "min_por_folha": 2,
+  "dificuldade": {"fácil": 20, "média": 55, "difícil": 25},
+  "formatos": {"calculo": 35, "direta": 25, "itens": 15, "duas": 10, "incorreta": 8, "caso": 7}
+ },
+ "provas_anteriores": {"pasta": "fontes/provas", "no_app": true, "nomes": ["Prova DEMO 2025 (fictícia)"]},
+ "app": {
+  "formulas": [
+   ["Juros", [["Juros simples", "J = C × i × n"], ["Montante composto", "M = C × (1 + i)^n"], ["Taxas equivalentes", "(1 + i_ano) = (1 + i_mês)^12"]]],
+   ["Estatística", [["Variância amostral", "s² = Σ(x − média)² ÷ (n − 1)"], ["Coeficiente de variação", "CV = desvio-padrão ÷ média"]]]
+  ]
+ }
+}

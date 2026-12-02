@@ -1,0 +1,47 @@
+PROVA DEMO 2025 (fictícia, escrita só para demonstrar o formato)
+
+Questão 1
+Um capital de R$ 5.000,00 aplicado a juros simples de 1,5% ao mês, durante 8 meses, rende juros de:
+A) R$ 600,00
+B) R$ 630,98
+C) R$ 5.600,00
+D) R$ 750,00
+
+Questão 2
+A taxa efetiva anual equivalente a 1,5% ao mês, em juros compostos, é de aproximadamente:
+A) 18,00%
+B) 19,56%
+C) 16,50%
+D) 21,00%
+
+Questão 3
+Assinale a alternativa INCORRETA sobre taxas de juros compostos.
+A) Taxas equivalentes produzem o mesmo montante no mesmo prazo.
+B) A taxa nominal precisa ser convertida antes de se calcular o montante.
+C) A taxa proporcional é sempre equivalente à taxa efetiva.
+D) A taxa efetiva considera a capitalização dentro do período.
+
+Questão 4
+Considere a série 10, 12, 12, 15, 21. A mediana e a moda são, respectivamente:
+A) 12 e 12
+B) 14 e 12
+C) 12 e 15
+D) 15 e 10
+
+Questão 5
+Sobre as medidas de dispersão, considere:
+I – A variância é expressa na unidade dos dados ao quadrado.
+II – O desvio-padrão nunca é negativo.
+III – A amplitude usa todos os valores da série.
+Está correto o que se afirma em:
+A) I e II, apenas.
+B) I e III, apenas.
+C) II e III, apenas.
+D) I, II e III.
+
+Questão 6
+Uma série tem média 40 e desvio-padrão 6. O coeficiente de variação é de:
+A) 6,7%
+B) 15%
+C) 24%
+D) 46%

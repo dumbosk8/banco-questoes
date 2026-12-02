@@ -1,0 +1,15 @@
+# Conteúdo programático normalizado do exame de demonstração (fictício).
+# Um código por linha; o nível 1 é o tema. Com nivel_folha = 3, os itens 1.1.1, 1.1.2... são as folhas.
+1 MATEMÁTICA FINANCEIRA
+1.1 Juros
+1.1.1 Juros simples: capital, taxa, prazo e montante; desconto racional simples
+1.1.2 Juros compostos: montante, comparação com juros simples
+1.2 Taxas de juros
+1.2.1 Taxas proporcionais e taxas equivalentes
+1.2.2 Taxa nominal e taxa efetiva
+2 ESTATÍSTICA DESCRITIVA
+2.1 Medidas de posição
+2.1.1 Média, mediana e moda; assimetria
+2.2 Medidas de dispersão
+2.2.1 Variância e desvio-padrão (populacional e amostral)
+2.2.2 Coeficiente de variação e amplitude

@@ -1,0 +1,44 @@
+{
+ "L01": {
+  "tema": "1",
+  "nome": "Matemática financeira",
+  "folhas": {
+   "1.1.1": {
+    "nome": "Juros simples: capital, taxa, prazo e montante; desconto racional simples",
+    "meta": 3
+   },
+   "1.1.2": {
+    "nome": "Juros compostos: montante, comparação com juros simples",
+    "meta": 3
+   },
+   "1.2.1": {
+    "nome": "Taxas proporcionais e taxas equivalentes",
+    "meta": 3
+   },
+   "1.2.2": {
+    "nome": "Taxa nominal e taxa efetiva",
+    "meta": 3
+   }
+  },
+  "total": 12
+ },
+ "L02": {
+  "tema": "2",
+  "nome": "Estatística descritiva",
+  "folhas": {
+   "2.1.1": {
+    "nome": "Média, mediana e moda; assimetria",
+    "meta": 4
+   },
+   "2.2.1": {
+    "nome": "Variância e desvio-padrão (populacional e amostral)",
+    "meta": 4
+   },
+   "2.2.2": {
+    "nome": "Coeficiente de variação e amplitude",
+    "meta": 4
+   }
+  },
+  "total": 12
+ }
+}

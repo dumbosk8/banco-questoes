@@ -1,0 +1,6 @@
+# Cole aqui o conteúdo programático normalizado (veja docs/01-edital.md e prompts/00-normalizar-edital.md).
+1 PRIMEIRO TEMA
+1.1 Primeiro tópico
+1.2 Segundo tópico
+2 SEGUNDO TEMA
+2.1 Primeiro tópico

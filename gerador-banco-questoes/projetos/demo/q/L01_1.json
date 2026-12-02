@@ -1,0 +1,194 @@
+[
+ {
+  "id": "L01-001",
+  "sub": "1.1.1",
+  "dif": "fácil",
+  "formato": "calculo",
+  "enun": "Um capital de R$ 2.000,00 é aplicado a juros simples de 2% ao mês durante 6 meses. Os juros obtidos no período são de:",
+  "alts": [
+   "R$ 252,32",
+   "R$ 240,00",
+   "R$ 2.240,00",
+   "R$ 120,00"
+  ],
+  "ok": 1,
+  "com": "J = C × i × n = 2.000 × 0,02 × 6 = R$ 240. R$ 252,32 seria o juro a juros compostos; R$ 2.240 é o montante, e não o juro do período.",
+  "tab": null
+ },
+ {
+  "id": "L01-002",
+  "sub": "1.1.1",
+  "dif": "média",
+  "formato": "direta",
+  "enun": "No regime de juros simples, o montante de uma aplicação cresce ao longo do prazo:",
+  "alts": [
+   "exponencialmente, porque os juros de cada período passam a render novos juros.",
+   "de forma decrescente, porque a taxa efetiva diminui a cada novo período.",
+   "apenas no vencimento, sem nenhum acúmulo de juros ao longo do prazo.",
+   "linearmente, porque os juros de cada período incidem só sobre o capital inicial."
+  ],
+  "ok": 3,
+  "com": "Nos juros simples, J = C × i × n: cada período rende o mesmo valor sobre o capital inicial, e o montante é uma reta em função do prazo. O crescimento exponencial é característico dos juros compostos.",
+  "tab": null
+ },
+ {
+  "id": "L01-003",
+  "sub": "1.1.1",
+  "dif": "difícil",
+  "formato": "calculo",
+  "enun": "Uma loja cobra juros simples de 3% ao mês. Um cliente quer quitar hoje uma dívida que, no vencimento, daqui a 5 meses, será de R$ 1.150,00. Pelo desconto racional (por dentro) simples, o valor a pagar hoje é de:",
+  "alts": [
+   "R$ 977,50",
+   "R$ 992,02",
+   "R$ 1.000,00",
+   "R$ 1.150,00"
+  ],
+  "ok": 2,
+  "com": "Valor atual racional simples: A = N ÷ (1 + i × n) = 1.150 ÷ 1,15 = R$ 1.000. R$ 977,50 aplica o desconto comercial, N × (1 − i × n); R$ 992,02 desconta a juros compostos.",
+  "tab": null
+ },
+ {
+  "id": "L01-004",
+  "sub": "1.1.2",
+  "dif": "média",
+  "formato": "calculo",
+  "enun": "Um investidor aplica R$ 10.000,00 a juros compostos de 1% ao mês por 3 meses. O montante ao final do prazo é de:",
+  "alts": [
+   "R$ 10.300,00",
+   "R$ 10.330,00",
+   "R$ 10.301,00",
+   "R$ 10.303,01"
+  ],
+  "ok": 3,
+  "com": "M = C × (1 + i)^n = 10.000 × 1,01³ = 10.000 × 1,030301 = R$ 10.303,01. R$ 10.300 é o montante a juros simples; a diferença de R$ 3,01 são os juros sobre juros.",
+  "tab": null
+ },
+ {
+  "id": "L01-005",
+  "sub": "1.1.2",
+  "dif": "média",
+  "formato": "duas",
+  "enun": "Sobre a comparação entre juros simples e compostos à mesma taxa:\nO analista A afirma que, para prazos maiores que um período, o montante composto supera o montante simples.\nO analista B argumenta que, para prazos menores que um período, o montante simples supera o composto.\nPode-se afirmar que:",
+  "alts": [
+   "Somente A está correto.",
+   "Somente B está correto.",
+   "Ambos estão corretos.",
+   "Ambos estão incorretos."
+  ],
+  "ok": 2,
+  "com": "Com n > 1, (1 + i)^n > 1 + i × n, e o regime composto rende mais (A). Com 0 < n < 1 a desigualdade se inverte e o simples rende mais (B), o que explica o uso de juros simples em frações de período.",
+  "tab": null
+ },
+ {
+  "id": "L01-006",
+  "sub": "1.1.2",
+  "dif": "difícil",
+  "formato": "itens",
+  "enun": "Sobre a capitalização composta, considere:\nI – Dobrar o prazo, mantida a taxa, mais que dobra os juros acumulados.\nII – A taxa de 10% ao mês, capitalizada por 2 meses, equivale a 21% no bimestre.\nIII – Aplicar a 1% ao mês por 12 meses rende o mesmo que aplicar a 12% ao ano.\nEstá correto o que se afirma em:",
+  "alts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "ok": 0,
+  "com": "Os juros compostos crescem mais que proporcionalmente ao prazo (I), e 1,10² − 1 = 21% (II). Já 1,01¹² − 1 ≈ 12,68% ao ano, acima de 12% (III errada).",
+  "tab": null
+ },
+ {
+  "id": "L01-007",
+  "sub": "1.2.1",
+  "dif": "média",
+  "formato": "calculo",
+  "enun": "Em juros compostos, a taxa trimestral equivalente a 2% ao mês é de aproximadamente:",
+  "alts": [
+   "6,12%",
+   "6,00%",
+   "6,18%",
+   "5,88%"
+  ],
+  "ok": 0,
+  "com": "i trimestral = (1 + 0,02)³ − 1 = 1,061208 − 1 ≈ 6,12%. 6% é a taxa proporcional, que só é equivalente no regime de juros simples.",
+  "tab": null
+ },
+ {
+  "id": "L01-008",
+  "sub": "1.2.1",
+  "dif": "fácil",
+  "formato": "direta",
+  "enun": "Em juros simples, duas taxas referidas a prazos diferentes são proporcionais quando:",
+  "alts": [
+   "produzem o mesmo montante apenas quando capitalizadas de forma composta.",
+   "a razão entre elas é igual à razão entre os prazos a que se referem.",
+   "têm o mesmo valor numérico, qualquer que seja o prazo de referência.",
+   "uma delas é igual ao quadrado da outra, para qualquer par de prazos."
+  ],
+  "ok": 1,
+  "com": "Taxas proporcionais seguem i₁ ÷ i₂ = n₁ ÷ n₂: 1% ao mês é proporcional a 12% ao ano. Em juros simples, taxas proporcionais também são equivalentes; em juros compostos, não.",
+  "tab": null
+ },
+ {
+  "id": "L01-009",
+  "sub": "1.2.1",
+  "dif": "média",
+  "formato": "incorreta",
+  "enun": "Sobre taxas equivalentes em juros compostos, é INCORRETO afirmar que:",
+  "alts": [
+   "a taxa anual equivalente a uma taxa mensal é obtida multiplicando-se a taxa mensal por 12.",
+   "taxas equivalentes produzem o mesmo montante a partir do mesmo capital e no mesmo prazo.",
+   "a taxa anual equivalente a 1% ao mês é maior que 12% ao ano.",
+   "a conversão usa a relação (1 + taxa anual) = (1 + taxa mensal) elevado a 12."
+  ],
+  "ok": 0,
+  "com": "Multiplicar por 12 dá a taxa proporcional, válida em juros simples. Em compostos, (1 + i_ano) = (1 + i_mês)^12, e 1% ao mês equivale a cerca de 12,68% ao ano. As demais afirmativas estão corretas.",
+  "tab": null
+ },
+ {
+  "id": "L01-010",
+  "sub": "1.2.2",
+  "dif": "média",
+  "formato": "calculo",
+  "enun": "Uma taxa nominal de 24% ao ano, com capitalização mensal, corresponde a uma taxa efetiva anual de aproximadamente:",
+  "alts": [
+   "24,00%",
+   "26,82%",
+   "26,08%",
+   "25,44%"
+  ],
+  "ok": 1,
+  "com": "A taxa nominal de 24% ao ano capitalizada mensalmente é de 2% ao mês. Efetiva anual = 1,02¹² − 1 ≈ 26,82%. 24% é a própria taxa nominal, que ignora a capitalização.",
+  "tab": null
+ },
+ {
+  "id": "L01-011",
+  "sub": "1.2.2",
+  "dif": "média",
+  "formato": "direta",
+  "enun": "A taxa nominal se distingue da taxa efetiva porque, na taxa nominal:",
+  "alts": [
+   "o valor é sempre maior que o da taxa efetiva referida ao mesmo prazo.",
+   "o uso é restrito às operações feitas no regime de juros simples.",
+   "o período a que a taxa se refere difere do período de capitalização.",
+   "a inflação do período já está incluída no percentual informado."
+  ],
+  "ok": 2,
+  "com": "Na taxa nominal, o prazo da taxa (ano) não coincide com o da capitalização (mês). Ela é convertida em taxa do período de capitalização e, daí, na efetiva, que costuma ser maior que a nominal.",
+  "tab": null
+ },
+ {
+  "id": "L01-012",
+  "sub": "1.2.2",
+  "dif": "difícil",
+  "formato": "caso",
+  "enun": "Um banco oferece duas aplicações de 1 ano: a primeira paga 12% ao ano com capitalização mensal; a segunda, 12,5% ao ano com capitalização anual. Um investidor que busca o maior retorno efetivo deve escolher:",
+  "alts": [
+   "a segunda, porque a taxa de 12,5% é maior que a de 12% da primeira.",
+   "qualquer uma delas, porque as duas têm a mesma taxa efetiva anual.",
+   "a segunda, porque a capitalização anual sempre rende mais que a mensal.",
+   "a primeira, cuja taxa efetiva é de cerca de 12,68% ao ano."
+  ],
+  "ok": 3,
+  "com": "Efetiva da primeira: 1,01¹² − 1 ≈ 12,68% ao ano, acima dos 12,5% da segunda. Comparar taxas nominais com capitalizações diferentes leva ao erro: compare sempre as taxas efetivas.",
+  "tab": null
+ }
+]

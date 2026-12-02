@@ -1,0 +1,85 @@
+{
+ "arvore": [
+  {
+   "code": "1",
+   "nome": "Matemática financeira",
+   "kids": [
+    {
+     "code": "1.1",
+     "nome": "Juros",
+     "kids": [
+      {
+       "code": "1.1.1",
+       "nome": "Juros simples: capital, taxa, prazo e montante; desconto racional simples"
+      },
+      {
+       "code": "1.1.2",
+       "nome": "Juros compostos: montante, comparação com juros simples"
+      }
+     ]
+    },
+    {
+     "code": "1.2",
+     "nome": "Taxas de juros",
+     "kids": [
+      {
+       "code": "1.2.1",
+       "nome": "Taxas proporcionais e taxas equivalentes"
+      },
+      {
+       "code": "1.2.2",
+       "nome": "Taxa nominal e taxa efetiva"
+      }
+     ]
+    }
+   ],
+   "curto": "Tema 1",
+   "peso": "40% a 60%",
+   "peso_min": 40,
+   "peso_max": 60
+  },
+  {
+   "code": "2",
+   "nome": "Estatística descritiva",
+   "kids": [
+    {
+     "code": "2.1",
+     "nome": "Medidas de posição",
+     "kids": [
+      {
+       "code": "2.1.1",
+       "nome": "Média, mediana e moda; assimetria"
+      }
+     ]
+    },
+    {
+     "code": "2.2",
+     "nome": "Medidas de dispersão",
+     "kids": [
+      {
+       "code": "2.2.1",
+       "nome": "Variância e desvio-padrão (populacional e amostral)"
+      },
+      {
+       "code": "2.2.2",
+       "nome": "Coeficiente de variação e amplitude"
+      }
+     ]
+    }
+   ],
+   "curto": "Tema 2",
+   "peso": "40% a 60%",
+   "peso_min": 40,
+   "peso_max": 60
+  }
+ ],
+ "folhas": [
+  "1.1.1",
+  "1.1.2",
+  "1.2.1",
+  "1.2.2",
+  "2.1.1",
+  "2.2.1",
+  "2.2.2"
+ ]
+}
